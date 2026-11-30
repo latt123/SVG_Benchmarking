@@ -41,8 +41,14 @@ We edited the correlation and aupr evaluation notebooks (in `eval_simulate_data`
     - Edit `compute_correlation` and `compute_aupr` (etc.) functions to include `normhsic`. 
     - Compute results for all datasets in Dataframe. Add variable for technology.
 
+## Plots for paper
+Figures for "A Normalised Kernel Test for Independence" are created here [python plots](plots_for_paper.ipynb) and [R plots](plots_for_paper_R.ipynb).
+
+## Evaluate Statistical Calibration
+In `plots_for_paper_R.ipynb` notebook we recreate the plots from original benchmark in `statistical_calibration/02_plot.ipynb` using the same functions for the methods `normhsic`, `normhsic_aggregated` and `SPARKX`. 
+
 ## .gitignore
 We modify the .gitignore file to not track results files (h5ad, csv, txt).
 
-
 ## Managing Python Project with uv
+
